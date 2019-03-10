@@ -26,3 +26,4 @@ for V ∈ N, N ∈ N, X ∈ N.
 ## Reminder to myself
 Need to improve sketch_190223b to visualize negative numbers.
 Those seem to have an important impact ...
+Created a primitive image just in case i can't remember later ![](https://i.imgur.com/FujA3BW.png)
