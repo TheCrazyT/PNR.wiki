@@ -14,3 +14,5 @@ also:
 (N+V\*X) mod (N-X) = ((V+1)*N) mod (N-X)
 
 (N+V\*X) mod (N-X) = (V\*N+N) mod (N-X)
+
+for V ∈ N, N ∈ N, X ∈ N.
