@@ -13,7 +13,7 @@ and also:
 
 
 
-## general rule:
+## General rule
 
 (N+V\*X) mod (N-X) = ((V+1)*N) mod (N-X)
 
@@ -22,3 +22,7 @@ and also:
 (N-X)-((N-(V+1)\*X) mod (N-X)) = (V\*N) mod (N-X)
 
 for V ∈ N, N ∈ N, X ∈ N.
+
+## Reminder to myself
+Need to improve sketch_190223b to visualize negative numbers.
+Those seem to have an important impact ...
