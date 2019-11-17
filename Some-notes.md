@@ -4,6 +4,9 @@
 
 for 2< X < N ... but why?
 
+**Because:** (2\*N) / (N-X) = (N+X)/(N-X) + (N-X)/(N-X) = (N+X+N-X)/(N-X)
+
+
 also:
 
 (N+2\*X) mod (N-X) = (3\*N) mod (N-X)
