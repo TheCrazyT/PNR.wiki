@@ -60,3 +60,5 @@ Created a primitive image just in case i can't remember later ![](https://i.imgu
 * * but: since floor is used in #1, this may not play any role at all
 
 [#1 & #2](https://www.wolframalpha.com/input/?i=table%5B%7Bx%2C%28floor%28x%2F2%2B1%29%21%29%5E2+mod+x%2Cfloor%28%28x%2B1%29%2F4%29%2C%28%28x%2F2%2B1%29%21%29%5E2+mod+x%2C%28%28x%2B1%29%2F4%29%7D+%2C%7Bx%2C1%2B19*0%2C19%2B19*0%7D%5D)
+
+[#3](https://www.wolframalpha.com/input/?i=Table%5B%7Bx%2C%28floor%28x%2F2%29%21%29%5E2+mod+x%7D%2C%7Bx%2C1%2C20%7D%5D)
