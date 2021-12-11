@@ -26,6 +26,15 @@ and also:
 
 for V ∈ N, N ∈ N, X ∈ N.
 
+
+
+(N-1)!+1 = A * N
+
+for A ∈ N, N ∈ N.
+
+(also maybe: (N-2)!-1 = A * N ; still need to figure out why)
+
+
 ## Reminder to myself
 Need to improve sketch_190223b to visualize negative numbers.
 
