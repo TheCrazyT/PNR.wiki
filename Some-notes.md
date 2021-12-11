@@ -26,13 +26,21 @@ and also:
 
 for V ∈ N, N ∈ N, X ∈ N.
 
-
+***
 
 (N-1)!+1 = A * N
 
 for A ∈ N, N ∈ N.
 
 (also maybe: (N-2)!-1 = A * N ; still need to figure out why)
+
+
+***
+
+
+![](https://render.githubusercontent.com/render/math?math=\lfloor%20N/2%20%2b%201\rfloor!^2\mod%20N%20=%20\lfloor(N%20%2B%201)/4\rfloor)
+
+(where \[ and \] stands for "floor")
 
 
 ## Reminder to myself
