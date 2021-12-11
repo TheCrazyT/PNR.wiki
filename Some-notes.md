@@ -46,3 +46,4 @@ Created a primitive image just in case i can't remember later ![](https://i.imgu
 ## Wolframalpha research
 
 [#1](https://www.wolframalpha.com/input/?i=table%5B%7Bx%2C%28Floor%5Bx%2F2%2B1%5D%21%5E2%29+mod+x%2CFloor%28%28x%2B1%29%2F4%29%7D+%2C%7Bx%2C1%2B320*0%2C320%2B320*0%7D%5D)
+[#2 (some weird involvement with pi)](https://www.wolframalpha.com/input/?i=table%5B%7Bx%2C%28%28x%2F2%2B1%29%21%29%5E2+mod+x%2C%28%28x%2B1%29%2F4%29%7D+%2C%7Bx%2C1%2B19*0%2C19%2B19*0%7D%5D)
