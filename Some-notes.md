@@ -67,4 +67,4 @@ Created a primitive image just in case i can't remember later ![](https://i.imgu
 
 [#5](https://www.wolframalpha.com/input/?i=Table%5B%7Bx%2C%28%28x%2F2%2B1%2F2%29%21%29%5E2+mod+x%7D%2C%7Bx%2C1%2C20%7D%5D)
 
-[#6_1](https://www.wolframalpha.com/input/?i=Table%5B%7Bx%2C%28%28x%2F2%2B1%2F2%29%21%29%5E2+mod+x%7D%2C%7Bx%2C1%2C40%2C4%7D%5D) [#6_2](https://www.wolframalpha.com/input/?i=Table%5B%7Bx%2C%28%28x%2F2%2B1%2F2%29%21%29%5E2+mod+x%7D%2C%7Bx%2C3%2C40%2C4%7D%5D)
+[#6_1](https://www.wolframalpha.com/input/?i=Table%5B%7Bx%2C%28%28x%2F2%2B1%2F2%29%21%29%5E2+mod+x%2C%28x-1%29%2F4%7D%2C%7Bx%2C1%2C40%2C4%7D%5D) [#6_2](https://www.wolframalpha.com/input/?i=Table%5B%7Bx%2C%28%28x%2F2%2B1%2F2%29%21%29%5E2+mod+x%2C%28x%2B1%29%2F4%7D%2C%7Bx%2C3%2C40%2C4%7D%5D)
