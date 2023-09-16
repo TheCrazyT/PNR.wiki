@@ -71,4 +71,4 @@ Created a primitive image just in case i can't remember later ![](https://i.imgu
 
 [#7](https://www.wolframalpha.com/input?i=Table%5B%7Bcos%28%CF%80%2Fp%29+%2Ccos%28%28%CF%80+%CE%93%28p%29%29%2Fp%29%7D%2C%7Bp%2C+3%2C19%7D%5D) cos(π/p) = -cos((π Γ(p))/p)
 
-[#8]https://www.wolframalpha.com/input?i=%28%28%CF%80+%CE%93%28p%29%29%2Fp%29+mod+%CF%80++%3D+%28%28p-1%29%CF%80%29%2Fp
+[#8](https://www.wolframalpha.com/input?i=%28%28%CF%80+%CE%93%28p%29%29%2Fp%29+mod+%CF%80++%3D+%28%28p-1%29%CF%80%29%2Fp)
