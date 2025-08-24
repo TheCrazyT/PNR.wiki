@@ -72,3 +72,14 @@ Created a primitive image just in case i can't remember later ![](https://i.imgu
 [#7](https://www.wolframalpha.com/input?i=Table%5B%7Bcos%28%CF%80%2Fp%29+%2Ccos%28%28%CF%80+%CE%93%28p%29%29%2Fp%29%7D%2C%7Bp%2C+3%2C19%7D%5D) cos(π/p) = -cos((π Γ(p))/p)
 
 [#8](https://www.wolframalpha.com/input?i=%28%28+%CE%93%28p%29%29%2Fp%29+mod+1%3D+%28%28p-1%29%29%2Fp)
+
+***
+
+
+The function:
+
+$x = \frac{n!}{2*(n!)}$
+
+contains factorisation numbers with all prime factors in a specific range (none contains a modulo of 0):
+
+[#9](https://www.google.com/url?q=https%3A%2F%2Fwww.wolframalpha.com%2Finput%3Fi%3DTable%255BFactorInteger%255B%2528x*2%2529%2521%252Fx%2521%255D%252C%257Bx%252C40%252C50%257D%255D)
